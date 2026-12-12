@@ -58,7 +58,7 @@ function validateEmail(email){
 }
 function handlelogin(){
 
-  axios.post("http://localhost:5000/adminlogin", {
+  axios.post("https://backend-xi-beryl-39.vercel.app/adminlogin", {
     username: adminUser,
     password: adminPass
   })
@@ -83,7 +83,7 @@ function send()
 {
   
    setstatus(true)
-  axios.post("http://localhost:5000/sendmail", {msg:msg, subject:subject, emaillist:emaillist})
+  axios.post("https://backend-xi-beryl-39.vercel.app/sendmail", {msg:msg, subject:subject, emaillist:emaillist})
   .then(function(data)
     {
       if (data.data === true)
@@ -107,7 +107,7 @@ function send()
   })
 }
 function getHistory(){
-    axios.get("http://localhost:5000/history").then(function(data){
+    axios.get("https://backend-xi-beryl-39.vercel.app/history").then(function(data){
         console.log("History Response:", data.data)
 
         if(Array.isArray(data.data)){

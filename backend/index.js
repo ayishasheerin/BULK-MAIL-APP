@@ -8,9 +8,7 @@ dns.setServers(['8.8.8.8', '1.1.1.1'])
 const app = express()
 
 app.use(cors({
-    origin: "http://localhost:3000",
-    methods: ["GET", "POST", "OPTIONS"],
-    allowedHeaders: ["Content-Type"]
+    origin: "https://frontend-nu-lac-74.vercel.app"
 }))
 app.use(express.json())
 
